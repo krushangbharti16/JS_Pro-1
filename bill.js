@@ -1,0 +1,15 @@
+var productName = "Pencil";
+var price = 40; 
+var quantity = 20; 
+var discountPercent = 10; 
+var totalAmount = price * quantity;
+var discountAmount = (totalAmount * discountPercent) / 100;
+var finalAmount = totalAmount - discountAmount;
+console.log("--- BILL DETAILS ---");
+console.log("Product Name: ".concat(productName));
+console.log("Price per item: \u20B9".concat(price));
+console.log("Quantity: ".concat(quantity));
+console.log("Total Amount: \u20B9".concat(totalAmount));
+console.log("Discount (".concat(discountPercent, "%): \u20B9").concat(discountAmount));
+console.log("Final Bill Amount: \u20B9".concat(finalAmount));
+console.log("------------------------");

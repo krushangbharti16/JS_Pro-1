@@ -1,0 +1,16 @@
+var empName = "Mayank";
+var basicSalary = 1200;
+var hra = 0.2 * basicSalary;
+var da = 0.1 * basicSalary;
+var pf = 0.12 * basicSalary;
+var grossSalary = basicSalary + hra + da;
+var netSalary = grossSalary - pf;
+console.log("--- SALARY DETAILS ---");
+console.log("Employee Name: ".concat(empName));
+console.log("Basic Salary: $".concat(basicSalary));
+console.log("HRA (20%): $".concat(hra));
+console.log("DA (10%): $".concat(da));
+console.log("PF Deduction (12%): $".concat(pf));
+console.log("Gross Salary: \u20B9".concat(grossSalary));
+console.log("Net Salary: \u20B9".concat(netSalary));
+console.log("-------------------------");
